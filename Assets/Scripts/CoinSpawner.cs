@@ -4,7 +4,7 @@ public class CoinSpawner : MonoBehaviour
 {
     public Coin prefab;
 
-    void Start() => InvokeRepeating(nameof(Spawn), 2f, 2f);
+    void Start() => InvokeRepeating(nameof(Spawn), 0f, 2f);
 
     void Spawn()
     {
